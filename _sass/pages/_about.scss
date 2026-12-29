@@ -9,10 +9,3 @@
 @media (max-width: 640px) { .ab-timeline__item { grid-template-columns: minmax(0, 1fr); } }
 
 .ab-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; font-size: var(--t-card-b); line-height: 1.45; color: var(--graphite); }
-
-// Weekly contributions — 52 slots on an ink baseline
-.ab-weeks { margin-top: 40px; display: grid; grid-template-columns: repeat(52, minmax(0, 1fr)); gap: 3px; align-items: end; height: 120px; border-bottom: 2px solid var(--ink); }
-.ab-weeks span { height: var(--h, 3px); min-height: 3px; border-radius: 3px 3px 0 0; background: var(--mid); }
-.ab-weeks span[style] { background: var(--ink); }
-.ab-weeks span.key { background: var(--red); }
-.ab-weeks__axis { display: flex; justify-content: space-between; margin-top: 8px; font-family: var(--mono); font-size: var(--t-note); text-transform: uppercase; color: var(--note); }

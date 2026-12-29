@@ -4,7 +4,7 @@ layout: default
 {%- comment -%}
 Case studies, posts, framework, playbook. Content is a series of <section class="section" id="..." data-toc="Title">.
 Front matter: kicker, title, tagline, meta, bg_word, skills (skill slugs), hero_stats [{value,label,tone}],
-toc (true), back {url,label}, next {url,label}.
+toc (true), back {url,label}, next_link {url,label} (`next` is reserved by Jekyll).
 {%- endcomment -%}
 {%- if page.toc %}
 <div class="readbar" data-readbar hidden>
@@ -56,7 +56,7 @@ toc (true), back {url,label}, next {url,label}.
 
 <nav class="nextnav" aria-label="Continue">
   <a class="tlink" href="{{ back_url | relative_url }}">← {{ back_label }}</a>
-  {%- if page.next %}
-  <a class="btn" href="{{ page.next.url | relative_url }}">{{ page.next.label }} →</a>
+  {%- if page.next_link %}
+  <a class="btn" href="{{ page.next_link.url | relative_url }}">{{ page.next_link.label }} →</a>
   {%- endif %}
 </nav>

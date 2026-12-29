@@ -14,7 +14,7 @@ Positioning: product management for conversational and agentic AI. Every homepag
 Skill: `title, order, tag (Product|Delivery), rubric, bg_word, tagline, description, tile_stat, tile_label, tile_line (unused on the tile), graphic, proved_by: [{url, kind, read_time}]`.
 `graphic` is one of the mini-graphics in `_includes/mini-graphic.html`.
 
-Case study: `title, short_title, description, tagline, kicker, meta, read_time, bg_word, order, tile_tone (ink|surface), tile_kicker, tile_title, tile_stat, skills: [slugs], hero_stats: [{value, label, tone}], next: {url, label}`.
+Case study: `title, short_title, description, tagline, kicker, meta, read_time, bg_word, order, tile_tone (ink|surface), tile_kicker, tile_title, tile_stat, skills: [slugs], hero_stats: [{value, label, tone}], next_link: {url, label}`.
 
 Post / framework: as case study minus tile fields, plus `writing_type (Framework|Playbook|Essay|Article), list_title, summary`.
 **Never change a post's `category` or filename date** — they form the live URL (e.g. `/technical%20deep-dive/2026/02/18/...`).
@@ -46,6 +46,6 @@ One H1 per page (layouts provide it); each section starts with a `.label` then `
 - [ ] Template order followed; every section has label + two-tone H2
 - [ ] No inline styles except data custom properties (`--w`, `--l`, `--h`)
 - [ ] Every number traced; honesty labels on judgement/illustrative charts
-- [ ] Confidentiality grep clean: `grep -riEf "$CLIENT_NAMES" _site --include='*.html' -l | grep -v rahul-mahima`
+- [ ] Confidentiality grep clean: `grep -riEf "$CLIENT_NAMES" _site --include='*.html' -l | grep -v rahul-mahima` (`CLIENT_NAMES` is a pattern file kept outside this public repo; never write the names here)
 - [ ] `make proof` passes (build + internal link check)
 - [ ] Checked at 1440, 1024, 768 and 375px; no horizontal scroll
