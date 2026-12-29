@@ -37,7 +37,7 @@ On March 22, 2026, I shipped two AI-powered products from scratch — products w
 
 <div class="metric-box"><span class="metric-box__label">Tests Written</span><span class="metric-box__number">100+</span></div>
 
-The two products: [Career Enabler](https://github.com/Arcanag/career-enabler), an AI resume tailoring and job search platform, and [Agentic PM](https://github.com/Arcanag/agentic-pm), an AI-powered project management OS with 6 autonomous agents. Both built with Claude Code as my development partner.
+The two products: Career Enabler, an AI resume tailoring and job search platform, and Agentic PM, an AI-powered project management OS with 6 autonomous agents. Both built with Claude Code as my development partner.
 
 But the headline isn't really about speed. It's about what made the speed possible.
 
@@ -150,7 +150,3 @@ I'm not a 10x engineer. I'm a PM with enough technical depth to make architectur
 <div class="callout"><p>The leverage comes from combining deep product judgment with AI-native development tools. The system is the multiplier, not the typing speed.</p></div>
 
 If you're a PM thinking about building something with AI coding tools, start with the workflow. Set up your ticket tracker. Enforce branch-per-feature. Write tests. The AI will generate code at whatever speed it generates code — your job is to make sure that speed doesn't turn into chaos.
-
----
-
-*Both projects are open source: [Career Enabler](https://github.com/Arcanag/career-enabler) and [Agentic PM](https://github.com/Arcanag/agentic-pm).*

@@ -82,6 +82,6 @@ Every chart gets `role="img"` and an `aria-label` summarising its data. Judgemen
 | `_framework.scss` | `.fw-` | layer funnel (`.fw-layers`), formula box (`.fw-formula`), 2×2 matrix (`.fw-matrix`), the interactive explorer (`.fw-explorer`, tabs, nodes, glossary, ownership) |
 | `_playbook.scss` | `.pb-` | pyramid (`.pb-pyramid`), inline code in H2 (`.pb-inline`) |
 | `_posts.scss` | `.po-` | ladder, comparison table, cost pipeline, 2×2 matrix, cycle, spectrum, two clocks, ground, quote |
-| `_about.scss` | `.ab-` | experience timeline, weekly contributions bars |
+| `_about.scss` | `.ab-` | experience timeline |
 
 **Known duplication to consolidate:** the Gantt (`.bk-gantt`, `.skn-gantt`), the A → B swap (`.sk-swap`, `.skn-swap`) and the histogram (`.ag-hist`, `.skn-hist`) are near-duplicates. Promote each to `_charts.scss` the next time one of them changes.

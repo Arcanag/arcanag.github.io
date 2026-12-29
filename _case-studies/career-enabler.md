@@ -104,8 +104,6 @@ The business model is freemium: 3 free generations to prove value, then $9/month
   <span class="metric-box__number">$9/month</span>
 </div>
 
-**[View on GitHub](https://github.com/Arcanag/career-enabler)**
-
 ## Architecture & Technical Decisions
 {: #architecture--technical-decisions}
 
@@ -266,7 +264,3 @@ Some are rough. Some will need rework. But the product works, the code is real, 
 ### 5. The Jira Discipline Matters Even When You Are Solo
 
 Every one of the 44 PRs had a ticket. This was not bureaucracy — it was thinking clearly about scope before writing code. Multiple times, writing the acceptance criteria made me realize I was over-scoping a feature and should split it.
-
----
-
-*Career Enabler is open source. [View the code on GitHub.](https://github.com/Arcanag/career-enabler)*
