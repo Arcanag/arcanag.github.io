@@ -24,8 +24,7 @@
 .skill-tile__cta { margin-top: 14px; font-size: clamp(14px, 0.95vw, 17px); font-weight: 600; }
 
 // Case tiles — primary on Ink, secondary on Surface
-.cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 1.4vw, 28px); list-style: none; margin: 0; padding: 0; }
-@media (max-width: 980px) { .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 1.4vw, 28px); list-style: none; margin: 0; padding: 0; }
 @media (max-width: 640px) { .cases { grid-template-columns: minmax(0, 1fr); } }
 .case-tile {
   height: 100%; display: grid; grid-template-rows: auto 1fr auto auto; gap: 16px; padding: 32px;

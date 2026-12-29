@@ -36,7 +36,7 @@ I built **16 features, closed 44 pull requests, and launched a full AI product i
 There's a recursive quality to what I built on March 22, 2026.
 
 - **Layer 1: The Tool** — I used an AI agent (Claude Code) to write software.
-- **Layer 2: The Product** — The software I built ([Career Enabler](https://github.com/Arcanag/career-enabler)) uses AI to tailor resumes and prep for interviews.
+- **Layer 2: The Product** — The software I built (Career Enabler) uses AI to tailor resumes and prep for interviews.
 - **Layer 3: The Outcome** — The tailored resumes help professionals navigate career transitions effectively.
 
 <figure class="viz" role="img" aria-label="Three layers of AI: Claude Code as tool, Career Enabler as product, user outcomes">
@@ -84,7 +84,7 @@ I have Claude Code configured with 17 agents and 106 skills. It's not a chatbot 
 ## Layer 2: AI Inside the Product
 {: #layer-2-ai-inside-the-product}
 
-[Career Enabler](https://github.com/Arcanag/career-enabler) uses AI for some features and deliberately avoids it for others. The decision boundary taught me more about AI product design than any course.
+Career Enabler uses AI for some features and deliberately avoids it for others. The decision boundary taught me more about AI product design than any course.
 
 **Where LLMs excel:**
 
@@ -147,7 +147,7 @@ Shipping fast means making tradeoffs, and I want to be specific about what's str
 - **SQLite scaling ceiling** — Limits to single-user concurrency
 - **No A/B testing** — Can't compare AI output quality across prompts
 
-**[Agentic PM](https://github.com/Arcanag/agentic-pm) Strengths:** Clean agent separation, comprehensive database schema, multi-channel intake, Monte Carlo simulation for forecasting.
+**Agentic PM Strengths:** Clean agent separation, comprehensive database schema, multi-channel intake, Monte Carlo simulation for forecasting.
 
 **Agentic PM Gaps:**
 - **Cold start problem** — No historical data to calibrate estimation accuracy
@@ -174,7 +174,3 @@ I've read PM books, taken courses, studied frameworks. Building two products tau
 Here's what I believe about building: you don't need permission to ship. You don't need a title to make product decisions. You don't need a company's blessing to build software that solves real problems. The compound effect of shipping real software, with real tradeoffs, teaches more than any course or certification.
 
 The portfolio is the proof. The GitHub history is the track record. The architecture decisions are the case study.
-
----
-
-*Both projects are open source: [Career Enabler](https://github.com/Arcanag/career-enabler) and [Agentic PM](https://github.com/Arcanag/agentic-pm).*
